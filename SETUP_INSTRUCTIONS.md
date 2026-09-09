@@ -9,6 +9,8 @@
 2. npm run build
 3. Load unpacked in browser, select `dist/`
 
+`package.json` `overrides` pin patched `brace-expansion` / `minimatch` / `picomatch` / `serialize-javascript` (build-tool transitives). Do not drop them when refreshing the lockfile.
+
 ## Development
 - Build: `npm run build`
 - Clean: `npm run clean`

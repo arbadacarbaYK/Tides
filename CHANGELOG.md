@@ -1,3 +1,12 @@
+## 1.3.1
+
+Security lockfile pins for the gittr/OSV audit (dev/build tools, not the messenger runtime):
+
+- `rollup@2.80.0` (CVE-2026-27606) — already on GitHub; gittr.space still had 2.79.2
+- `brace-expansion` 1.1.18 / 2.1.4, `minimatch` 3.1.5 / 5.1.9, `picomatch` 2.3.2 / 4.0.4, `serialize-javascript@7.0.5`
+
+These match the open Dependabot PRs without jumping `@rollup/plugin-terser` to 1.x (that line needs Rollup 3+).
+
 ## 1.3.0
 
 Store-readiness release: permission audit and NIP-07 removal.
